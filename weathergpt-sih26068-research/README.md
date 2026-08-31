@@ -17,6 +17,7 @@ status codes and response samples are recorded in the files so nothing is assume
 | [disaster_warning_systems.md](./disaster_warning_systems.md) | NDMA/SACHET CAP feed (with a real captured CAP 1.2 alert), INCOIS tsunami, RSMC New Delhi cyclone, CWC floods, NRSC/Bhuvan, and the full CAP protocol + ingest pipeline. |
 | [existing_projects_and_tech.md](./existing_projects_and_tech.md) | Verified GitHub projects (Open-Meteo, Herbie, cfgrib, xarray, langchain, ollama, AI4Bharat, etc.) plus the LLM / translation / voice options (Bhashini, AI4Bharat, Whisper, Llama, Gemini). |
 | [architecture_and_innovation.md](./architecture_and_innovation.md) | Proposed end-to-end architecture, feature → data-source mapping, innovation & differentiators, risk table, and recommended build sequence. |
+| [presentation_outline.md](./presentation_outline.md) | Slide-by-slide SIH pitch-deck outline (16 core slides + 6 Q&A appendix slides) with key points and speaker notes, synthesizing all the research above. |
 
 ## Key takeaways
 
