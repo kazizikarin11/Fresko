@@ -18,6 +18,9 @@ status codes and response samples are recorded in the files so nothing is assume
 | [existing_projects_and_tech.md](./existing_projects_and_tech.md) | Verified GitHub projects (Open-Meteo, Herbie, cfgrib, xarray, langchain, ollama, AI4Bharat, etc.) plus the LLM / translation / voice options (Bhashini, AI4Bharat, Whisper, Llama, Gemini). |
 | [architecture_and_innovation.md](./architecture_and_innovation.md) | Proposed end-to-end architecture, feature → data-source mapping, innovation & differentiators, risk table, and recommended build sequence. |
 | [presentation_outline.md](./presentation_outline.md) | Slide-by-slide SIH pitch-deck outline (16 core slides + 6 Q&A appendix slides) with key points and speaker notes, synthesizing all the research above. |
+| [weathergpt_ppt_content.md](./weathergpt_ppt_content.md) | Dense, per-slide content for the 6-page SIH-finalist-style deck (title, problem/solution/architecture, technical approach, feasibility & viability, impact & benefits, research & references). |
+| **[weathergpt_presentation.pptx](./weathergpt_presentation.pptx)** | The actual PowerPoint file — 6 dense SIH-style slides with architecture diagrams, flowcharts, comparison tables, and a blue/green/white theme. Download and edit directly. |
+| [generate_pptx.py](./generate_pptx.py) | The python-pptx generator script that produces `weathergpt_presentation.pptx` from the content above (re-run `python3 generate_pptx.py` after edits). |
 
 ## Key takeaways
 
